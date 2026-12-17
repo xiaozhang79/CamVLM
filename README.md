@@ -1,6 +1,6 @@
 <div align="center">
 
-# Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding
+# [ICLR 2027] Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding
 
 <a href="https://scholar.google.com/citations?user=yYi80ToAAAAJ&hl=en">Xiao Zhang</a><sup>1,2</sup>&emsp;
 <a href="https://scholar.google.com/citations?user=u_RNsOUAAAAJ&hl=en">Wang Zeng</a><sup>2</sup>&emsp;
@@ -31,6 +31,8 @@ For deployment on real-world surveillance cameras, the learned actions and their
 <a href="https://arxiv.org/abs/2609.06475"><img src="https://img.shields.io/badge/arXiv-2609.06475-b31b1b.svg"></a> <a href="https://huggingface.co/collections/xiaozhang79/camvlm"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model%20%26%20Datasets-yellow"></a>
 
 ## 🚀 News
+
+**[2026/12]** CamVLM is accepted by ICLR 2027.
 
 **[2026/09]** Code, CamVLM-8B model, and the CCTV-Anomaly and CamTrack-53K datasets have been open-sourced.
 
