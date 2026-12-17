@@ -24,7 +24,7 @@ LVLMs have recently achieved remarkable progress in general-purpose video unders
 To address this limitation, we introduce a virtual camera simulation scheme. Specifically, we treat the full video frame as a 360° panoramic observation space and a local region within the frame as the current camera viewpoint. Within this space, the viewpoint is dynamically adjusted through parameterized translation and zoom operations according to the position and scale of the target object in the field of view. Based on this formulation, we introduce two high-quality, large-scale datasets, CCTV-Anomaly and CamTrack-53K, for learning surveillance anomaly understanding via SFT and camera viewpoint control via SFT and RL, respectively.
 
 **👁️ Real-world Deployment.**
-For deployment on real-world surveillance cameras, the learned actions and their associated parameters can be converted into executable camera control commands based on the camera hardware specifications, such as horizontal and vertical rotation ranges, angular resolution, field of view, and optical zoom or focal-length ranges.
+For deployment on real-world surveillance cameras, the learned parameterized actions can be converted into executable camera control commands based on the camera hardware specifications, such as horizontal and vertical rotation ranges, angular resolution, field of view, and optical zoom or focal-length ranges.
 
 <img src="assets/camvlm.png">
 
@@ -142,13 +142,13 @@ Three evaluation settings on CCTV-Anomaly:
 bash scripts/eval/cctv_anomaly/eval_full.sh
 ```
 
-#### Center 1/9 passive viewpoint (Simulating camera viewpoints (local regions) within a panoramic observation space (full frame))
+#### Passive viewpoint (Simulating camera viewpoints (local regions) within a 360° panoramic observation space (full frame))
 
 ```bash
 bash scripts/eval/cctv_anomaly/eval_passive.sh
 ```
 
-#### Dynamic viewpoint (Simulating camera viewpoints (local regions) within a panoramic observation space (full frame))
+#### Dynamic viewpoint (Simulating camera viewpoints (local regions) within a 360° panoramic observation space (full frame))
 
 ```bash
 bash scripts/eval/cctv_anomaly/eval_dynamic.sh
@@ -158,13 +158,13 @@ bash scripts/eval/cctv_anomaly/eval_dynamic.sh
 
 Two evaluation settings on UDVideoQA*:
 
-#### Center 1/9 passive viewpoint (Simulating camera viewpoints (local regions) within a panoramic observation space (full frame))
+#### Passive viewpoint (Simulating camera viewpoints (local regions) within a 360° panoramic observation space (full frame))
 
 ```bash
 bash scripts/eval/udvideoqa/eval_passive.sh
 ```
 
-#### Dynamic viewpoint (Simulating camera viewpoints (local regions) within a panoramic observation space (full frame))
+#### Dynamic viewpoint (Simulating camera viewpoints (local regions) within a 360° panoramic observation space (full frame))
 
 ```bash
 bash scripts/eval/udvideoqa/eval_dynamic.sh
